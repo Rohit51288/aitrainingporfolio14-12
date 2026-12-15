@@ -5,8 +5,8 @@
     "footer": "Built with Next.js"
   },
   "theme": {
-    "primary": "#1e40af",
-    "accent": "#f59e0b",
+    "primary": "#3f7868",
+    "accent": "#86cce0",
     "background": "light",
     "font": "modern",
     "layout": "classic",

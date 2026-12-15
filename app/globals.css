@@ -30,11 +30,11 @@ img {
 }
 
 .site {
-  --bg: #ffffff;
-  --bg-alt: #f6f7fb;
+  --bg: #fbfefc;
+  --bg-alt: #f1f8f6;
   --text: #1f2430;
   --muted: #5f6675;
-  --line: #e3e6ee;
+  --line: #dcebe6;
   --card: #ffffff;
   --radius: 14px;
   font-family: var(--font);
@@ -108,11 +108,10 @@ img {
 /* Hero */
 .hero {
   padding: 72px 0 56px;
-  background: linear-gradient(
-    160deg,
-    color-mix(in srgb, var(--primary) 12%, var(--bg)) 0%,
-    var(--bg) 70%
-  );
+  background:
+    radial-gradient(ellipse at 12% 18%, color-mix(in srgb, var(--primary) 14%, var(--bg)) 0%, transparent 42%),
+    radial-gradient(ellipse at 88% 78%, color-mix(in srgb, var(--accent) 20%, var(--bg)) 0%, transparent 46%),
+    linear-gradient(125deg, color-mix(in srgb, var(--primary) 5%, var(--bg)), var(--bg) 48%, color-mix(in srgb, var(--accent) 7%, var(--bg)));
 }
 .hero-inner {
   display: grid;
@@ -193,7 +192,11 @@ img {
   padding: 64px 0;
 }
 .section:nth-of-type(even) {
-  background: var(--bg-alt);
+  background: linear-gradient(
+    115deg,
+    color-mix(in srgb, var(--primary) 5%, var(--bg-alt)),
+    color-mix(in srgb, var(--accent) 8%, var(--bg-alt))
+  );
 }
 .section h2 {
   font-size: 1.75rem;
